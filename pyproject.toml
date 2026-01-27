@@ -1,0 +1,30 @@
+[project]
+name = "jeu-nom-a-definir"
+version = "0.1.0"
+description = "Nom du jeu par Mathilde, Nils, Vasyl, Hector à l'occasion des Trophées de la NSI 2026"
+authors = [
+    { name="Detroix23", email="detroix23@gmail.com" },
+]
+readme = "README.md"
+requires-python = ">=3.11"
+classifiers = [
+    "Typing :: Typed",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Natural Language :: French",
+]
+license = "GPL-3.0-or-later"
+license-files = ["licence.txt"]
+dependencies = []
+
+
+[project.urls]
+Repository = "https://gitlab.com/nsi_trophees2026/trophees"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
